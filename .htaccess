@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Mantém o diretório público como ponto único de entrada, inclusive no XAMPP.
+RewriteRule ^$ public/ [L]
+RewriteRule ^(.*)$ public/$1 [L]

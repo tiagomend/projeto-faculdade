@@ -2,6 +2,20 @@
 
 Sistema acadêmico de tarefas feito em PHP puro, MySQL, MVC e Apache.
 
+## Evidências da aplicação
+
+### Tela de login
+
+![Tela de login e cadastro](images/login.png)
+
+### Dashboard
+
+![Dashboard com a lista de tarefas](images/dashboard.png)
+
+### Tela de edição de tarefa
+
+![Formulário de edição de tarefa](images/editar.png)
+
 ## Executar com Docker
 
 ```bash
